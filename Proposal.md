@@ -162,7 +162,7 @@ Business Requirements Analysis (การวิเคราะห์ความ
 ### Well-Architected Analysis: วิเคราะห์จุดแข็ง-จุดอ่อนของสถาปัตยกรรมเบื้องต้นหรือสถาปัตยกรรมเดิมในแต่ละมิติของ Well-Architected Framework
 -
 ### Development/Improvement Plan: แผนในการพัฒนาสําหรับ Checkpoint #1, #2 และ Final
-- **Checkpoint #1**  - Foundation & Security
+**Checkpoint #1**  - Foundation & Security
 เป้าหมายหลัก: ทำให้ระบบ ปลอดภัย และ มี data protection เบื้องต้น
 สิ่งที่จะทำ
 
