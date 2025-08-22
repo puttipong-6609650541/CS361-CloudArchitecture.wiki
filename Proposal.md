@@ -77,7 +77,7 @@ SELLWAI VERSION 2
    • บำรุงรักษาระบบและแก้ไขข้อผิดพลาด เช่น Lambda timeout หรือ error logs
 
 ### Initial Architecture Diagram: สถาปัตยกรรมเบื้องต้นหรือสถาปัตยกรรมเดิม (กรณีใช้ระบบเดิมที่มีอยู่แล้วหรือตั้งต้นด้วยระบบที่มีผู้พัฒนาไว้แล้ว)
-![alt]https://discordapp.com/channels/@me/891656860309004288/1408515765329592371(url)
+![alt](https://drive.google.com/file/d/1CnNuknCXbmfuOweylGfLyfpzUrn3Sc3L/view?usp=sharing)
 ### Assumption & Constraints: สมมติฐานและข้อจํากัดที่ต้องพิจารณาในการออกแบบระบบ วิเคราะห์ความต้องการในเชิงธุรกิจ
 Assumption(สมมุติฐาน)
 
