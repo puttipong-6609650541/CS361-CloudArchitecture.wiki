@@ -16,7 +16,7 @@
 -
 ### Assumption & Constraints: สมมติฐานและข้อจํากัดที่ต้องพิจารณาในการออกแบบระบบ วิเคราะห์ความต้องการในเชิงธุรกิจ
 -
-### Well-Architected Analysis: วิเคราะห์จุดแข็ง-จุดอ่อนของสถาปัตยกรรมเบื้องต้นหรือสถาปัตยกรรมเดิมในแต่ละมิตขิอง Well-Architected Framework
+### Well-Architected Analysis: วิเคราะห์จุดแข็ง-จุดอ่อนของสถาปัตยกรรมเบื้องต้นหรือสถาปัตยกรรมเดิมในแต่ละมิติของ Well-Architected Framework
 -
 ### Development/Improvement Plan: แผนในการพัฒนาสําหรับ Checkpoint #1, #2 และ Final
 -
