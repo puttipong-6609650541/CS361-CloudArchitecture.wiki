@@ -113,60 +113,7 @@ Business Requirements Analysis (การวิเคราะห์ความ
 ### Well-Architected Analysis: วิเคราะห์จุดแข็ง-จุดอ่อนของสถาปัตยกรรมเบื้องต้นหรือสถาปัตยกรรมเดิมในแต่ละมิติของ Well-Architected Framework
 -
 ### Development/Improvement Plan: แผนในการพัฒนาสําหรับ Checkpoint #1, #2 และ Final
-**Checkpoint #1**  - Foundation & Security
-เป้าหมายหลัก: ทำให้ระบบ ปลอดภัย และ มี data protection เบื้องต้น
-สิ่งที่จะทำ
-
-1.ย้าย Secret ไป Secrets Manager-Lambda ดึง LINE API key จาก Secrets Manager
--Review โค้ดให้ไม่มี secret hard-coded
--Pillar: Security
-
-2.เปิด DynamoDB PITR
--ทดสอบ insert/delete record แล้วลองกู้ย้อนหลัง
--Pillar: Reliability
-
-3.ย้ายไปdeploy static website และเปิด S3 Versioning
--สร้าง bucket ใหม่ (หรือเปิดใน bucket เดิม) แล้วทดสอบ Versioning
--Pillar: Reliability
-
-4.CloudWatch Logs
--เก็บ Lambda execution logs
--ตั้ง Metric filter (เช่น error count)
--Pillar: Operational Excellence
-
-**Checkpoint #2** -Performance & Workflow
-เป้าหมายหลัก: ทำให้ระบบ เร็วขึ้น, รองรับ error ได้ดีขึ้น
-สิ่งที่จะทำ
-1.เพิ่ม CloudWatch Alarm
--ตั้ง threshold (error rate > 5%, latency > 1s)
--เชื่อมกับ SNS แจ้งเตือน 
--Pillar: Operational Excellence
-
-2.เพิ่ม DynamoDB GSI
--วิเคราะห์ query pattern ที่ใช้บ่อย (เช่นค้นหาตามวันที่, ตาม user)
--สร้าง GSI เพื่อ ลดการ scan
--Pillar: Performance Efficiency
-
-3.ใช้ SQS + DLQ
--Refactor workflow: Lambda ที่สร้าง report/แจ้ง LINE โดย ทำผ่าน SQS
--ถ้า error ให้ส่งไป DLQ
--Pillar: Reliability + Performance Efficiency
-
-**Final** – Analytics & Optimization
-เป้าหมายหลัก: เสริม analytics และ cost saving
-
-1.เพิ่ม S3 Lifecycle Policy
--report เก่า ถ้าถึง 60 วัน ไป Glacier 
--Pillar: Cost Optimization
-
-2.Athena Query เบื้องต้น
--Query top products, ยอดขายรวม จาก log/sales data ใน S3 
--Pillar: Sustainability/Analytics
-
-3.Lambda tuning
--ปรับ memory/timeout
--ลด execution time
--Pillar:Performance Efficiency
+-
 ### Success Criteria: วัดได้อย่างไรว่าโปรเจ็คสําเร็จ บรรลุผลตามเป้าหมายที่วางไว้
 1. ความถูกต้องและครบถ้วนของข้อมูลสินค้า (Data Accuracy & Completeness)
 
