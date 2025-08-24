@@ -157,7 +157,7 @@ Chatbot ตอบได้เฉพาะคำถามง่าย ๆ ไม�
 
 
 ### Well-Architected Analysis: วิเคราะห์จุดแข็ง-จุดอ่อนของสถาปัตยกรรมเบื้องต้นหรือสถาปัตยกรรมเดิมในแต่ละมิติของ Well-Architected Framework
--1.Operational Excellence
+1.Operational Excellence
 - จุดแข็ง
 ใช้ CloudWatch เพื่อติดตามเหตุการณ์ เช่น สินค้าคงเหลือ เติมstock
 ระบบแยกทำงานเป็นบางส่วน Lambda Function แต่ละส่วนทำให้แก้ไขได้ง่าย
@@ -257,11 +257,12 @@ Dashboard ยังไม่มีระบบ Pagination เมื่อข้�
 * ปรับ memory/timeout
 * ลด execution time
 * Pillar:Performance Efficiency
+
 ### Success Criteria: วัดได้อย่างไรว่าโปรเจ็คสําเร็จ บรรลุผลตามเป้าหมายที่วางไว้
 
 1. ความถูกต้องและครบถ้วนของข้อมูลสินค้า (Data Accuracy & Completeness)
 
-เกณฑ์วัดผล
+ เกณฑ์วัดผล
 
 * ข้อมูลสินค้า (ชื่อ, รุ่น, ราคา, stock, หมวดหมู่) ที่แสดงบน Dashboard ตรงกับฐานข้อมูล ≥ 95%
 
@@ -272,7 +273,7 @@ Dashboard ยังไม่มีระบบ Pagination เมื่อข้�
 
 2. ประสิทธิภาพการใช้งานระบบ (System Performance & Usability)
 
-เกณฑ์วัดผล
+ เกณฑ์วัดผล
 
 * เวลาค้นหาสินค้าผ่าน Dashboard ≤ 3 วินาที ต่อคำค้นหา
 
@@ -285,7 +286,7 @@ Dashboard ยังไม่มีระบบ Pagination เมื่อข้�
 
 3. ความน่าเชื่อถือและการแจ้งเตือน (Reliability & Notification)
 
-เกณฑ์วัดผล
+ เกณฑ์วัดผล
 
 * เมื่อ stock < 5 ระบบต้อง Trigger SNS และส่ง Email สำเร็จ ≥ 95% ของกรณีทดสอบ
 
@@ -298,7 +299,7 @@ Dashboard ยังไม่มีระบบ Pagination เมื่อข้�
 
 4. ประสบการณ์ผู้ใช้ (User Experience: Sales / Stock / Customer)
 
-เกณฑ์วัดผล
+ เกณฑ์วัดผล
 
 * พนักงานขายและคลังสินค้าใช้งาน Dashboard ได้โดยไม่ต้องพึ่งฝ่าย IT ≥ 80% ของผู้ทดสอบ
 
@@ -311,7 +312,7 @@ Dashboard ยังไม่มีระบบ Pagination เมื่อข้�
 
 5. การบริหารจัดการและความปลอดภัยของระบบ (Administration & Security)
 
-เกณฑ์วัดผล
+ เกณฑ์วัดผล
 
 * การจัดการสิทธิ์ผู้ใช้ผ่าน Cognito ทำงานถูกต้อง 100% (Sales / Stock / Admin / Marketing / Manager)
 
@@ -326,7 +327,7 @@ Dashboard ยังไม่มีระบบ Pagination เมื่อข้�
 
 6. การติดตามและวิเคราะห์เชิงธุรกิจ (Monitoring & Business Insights)
 
-เกณฑ์วัดผล
+ เกณฑ์วัดผล
 
 * ผู้บริหารและฝ่ายการตลาดเข้าถึง Dashboard / รายงานยอดขาย, Top products, สต็อกคงเหลือ ≥ 90% ของข้อมูลจริง
 
@@ -339,7 +340,7 @@ Dashboard ยังไม่มีระบบ Pagination เมื่อข้�
 
 7. การจัดการต้นทุนและความยั่งยืน (Cost Optimization & Sustainability)
 
-เกณฑ์วัดผล
+ เกณฑ์วัดผล
 
 * ระบบตั้งค่า Budget Alert และแจ้งเตือนเมื่อค่าใช้จ่ายเกิน threshold 100%
 
@@ -352,7 +353,7 @@ Dashboard ยังไม่มีระบบ Pagination เมื่อข้�
 
 8. ความพึงพอใจและการยอมรับระบบ (User Satisfaction & Adoption)
 
-เกณฑ์วัดผล
+ เกณฑ์วัดผล
 
 * พนักงานขายและคลังสินค้าให้คะแนนความพึงพอใจ ≥ 80%
 
